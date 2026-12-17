@@ -2,24 +2,15 @@
 
 Cinq prototypes pédagogiques Python 3.10+, indépendants et sans matériel requis.
 
-| Projet | Sujet |
-| --- | --- |
-| [01](01-robot-navigation-astar) | Navigation autonome A* |
-| [02](02-regulation-pid) | Régulation PID |
-| [03](03-bras-robotique-2d) | Cinématique |
-| [04](04-analyse-capteurs) | Traitement de données |
-| [05](05-autonomie-energetique) | Énergie |
+- [Navigation autonome avec A*](01-robot-navigation-astar)
+- [Simulateur de régulation PID](02-regulation-pid)
+- [Cinématique d’un bras robotique 2D](03-bras-robotique-2d)
+- [Analyse de données de capteurs](04-analyse-capteurs)
+- [Modèle d’autonomie énergétique](05-autonomie-energetique)
 
 ## Lancement
 
 Dans chaque dossier : `python main.py` puis `python -m unittest -v`.
-
-## Parcours de personnalisation
-
-- Comparer A* et Dijkstra sur deux cartes.
-- Comparer trois réglages PID.
-- Tracer une trajectoire du bras et vérifier l'erreur de reconstruction.
-- Étudier la sensibilité des détecteurs et du bilan énergétique.
 
 ## Provenance
 
